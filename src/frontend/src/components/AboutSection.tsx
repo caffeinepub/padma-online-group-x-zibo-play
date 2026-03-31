@@ -12,11 +12,11 @@ export function AboutSection() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <p className="text-brand-orange text-sm font-semibold uppercase tracking-widest mb-3">
-            Who We Are
+          <p className="text-brand-orange text-sm font-semibold tracking-widest mb-3">
+            Who we are
           </p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold uppercase text-white">
-            Meet the Partners
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+            Meet the partners
           </h2>
         </motion.div>
 
@@ -32,8 +32,8 @@ export function AboutSection() {
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-1.5 h-14 bg-brand-orange rounded-full" />
                 <div>
-                  <p className="text-xs font-semibold text-brand-orange uppercase tracking-widest">
-                    IT Sector Leader
+                  <p className="text-xs font-semibold text-brand-orange tracking-widest">
+                    IT sector leader
                   </p>
                   <h3 className="text-xl font-bold text-white">
                     About Padma Online Group
@@ -49,10 +49,10 @@ export function AboutSection() {
               </p>
               <div className="grid grid-cols-2 gap-3">
                 {[
-                  "Web Development",
-                  "Software Engineering",
-                  "Digital Marketing",
-                  "IT Consultancy",
+                  "Web development",
+                  "Software engineering",
+                  "Digital marketing",
+                  "IT consultancy",
                 ].map((service) => (
                   <div
                     key={service}
@@ -77,8 +77,8 @@ export function AboutSection() {
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-1.5 h-14 bg-brand-neon-green rounded-full" />
                 <div>
-                  <p className="text-xs font-semibold text-brand-neon-green uppercase tracking-widest">
-                    OTT Platform BD
+                  <p className="text-xs font-semibold text-brand-neon-green tracking-widest">
+                    OTT platform BD
                   </p>
                   <h3 className="text-xl font-bold text-white">
                     About Zibo Play
@@ -92,7 +92,6 @@ export function AboutSection() {
                 streaming quality powered by Padma Online Group's technology
                 expertise.
               </p>
-              {/* Content category chips */}
               <div className="flex flex-wrap gap-2">
                 {["Drama", "Movies", "Music", "Live"].map((cat) => (
                   <span

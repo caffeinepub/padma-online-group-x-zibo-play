@@ -5,25 +5,25 @@ const objectives = [
   {
     num: 1,
     icon: Wifi,
-    title: "Enhanced Streaming Quality",
+    title: "Enhanced streaming quality",
     desc: "Delivering HD and 4K content seamlessly to every user, everywhere in Bangladesh.",
   },
   {
     num: 2,
     icon: Monitor,
-    title: "Seamless User Interface",
+    title: "Seamless user interface",
     desc: "Best-in-class UX designed specifically for Bangladeshi users and usage patterns.",
   },
   {
     num: 3,
     icon: Server,
-    title: "Robust Content Delivery",
+    title: "Robust content delivery",
     desc: "Powered by enterprise-grade IT infrastructure for zero downtime and lightning speed.",
   },
   {
     num: 4,
     icon: MapPin,
-    title: "Localized Innovation",
+    title: "Localized innovation",
     desc: "Technology built for Bangladesh — in language, culture, and connectivity context.",
   },
 ];
@@ -39,11 +39,11 @@ export function ObjectivesSection() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <p className="text-brand-orange text-sm font-semibold uppercase tracking-widest mb-3">
-            What We Stand For
+          <p className="text-brand-orange text-sm font-semibold tracking-widest mb-3">
+            What we stand for
           </p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold uppercase text-white">
-            Partnership Key Objectives
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+            Partnership key objectives
           </h2>
         </motion.div>
 
@@ -58,7 +58,6 @@ export function ObjectivesSection() {
               transition={{ duration: 0.5, delay: i * 0.1 }}
               className="relative bg-white/5 border border-white/10 rounded-2xl p-7 hover:bg-white/10 hover:-translate-y-1 transition-all group"
             >
-              {/* Number badge */}
               <div className="absolute -top-4 left-7">
                 <div className="w-8 h-8 bg-brand-orange text-white text-sm font-bold rounded-full flex items-center justify-center shadow-lg">
                   {obj.num}

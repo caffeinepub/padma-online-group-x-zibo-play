@@ -12,11 +12,11 @@ export function VisionSection() {
           transition={{ duration: 0.6 }}
           className="text-center max-w-3xl mx-auto"
         >
-          <p className="text-brand-orange text-sm font-semibold uppercase tracking-widest mb-4">
-            Our Mission
+          <p className="text-brand-orange text-sm font-semibold tracking-widest mb-4">
+            Our mission
           </p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold uppercase text-white mb-6">
-            A Shared Vision for Innovation
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-6">
+            A shared vision for innovation
           </h2>
           <p className="text-white/70 text-lg leading-relaxed">
             Together, Padma Online Group and Zibo Play are redefining
@@ -29,21 +29,21 @@ export function VisionSection() {
           {[
             {
               icon: Lightbulb,
-              title: "Innovation First",
+              title: "Innovation first",
               desc: "Pioneering new technology standards for Bangladesh's digital economy.",
               color: "text-brand-orange",
               bg: "bg-brand-orange/10",
             },
             {
               icon: Globe,
-              title: "Digital Reach",
+              title: "Digital reach",
               desc: "Connecting millions of Bangladeshi users to world-class digital services.",
               color: "text-brand-cyan",
               bg: "bg-brand-cyan/10",
             },
             {
               icon: Zap,
-              title: "Powered by Expertise",
+              title: "Powered by expertise",
               desc: "Merging IT mastery with entertainment excellence for unmatched results.",
               color: "text-brand-neon-green",
               bg: "bg-brand-neon-green/10",

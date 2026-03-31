@@ -15,7 +15,6 @@ const circleNodes2 = [
   { x: 800, y: 450 },
 ];
 
-// Pre-computed grid dots
 const gridDots = Array.from({ length: 12 }, (_, r) =>
   Array.from({ length: 8 }, (_, c) => ({
     id: `dot-${r}-${c}`,
@@ -129,21 +128,21 @@ export function HeroSection() {
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm text-white/80 mb-6"
         >
           <span className="w-2 h-2 rounded-full bg-brand-neon-green animate-pulse" />
-          Official Partnership Announcement
+          Official partnership announcement
         </motion.div>
 
-        {/* Headline — SEO h1, size-capped for all screens */}
+        {/* Headline */}
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold uppercase leading-tight mb-4"
+          className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold leading-tight mb-4"
         >
           <span className="text-brand-orange block">
             Padma Online Group × Zibo Play
           </span>
           <span className="text-white block mt-1">
-            Empowering Digital Entertainment
+            Empowering digital entertainment
           </span>
           <span className="text-white block">in Bangladesh</span>
         </motion.h1>
@@ -154,7 +153,7 @@ export function HeroSection() {
           transition={{ duration: 0.5, delay: 0.3 }}
           className="text-sm sm:text-base md:text-lg text-white/70 mb-10 max-w-xl mx-auto leading-relaxed"
         >
-          Bangladesh's Leading IT Experts Partner with Premier OTT Platform
+          Bangladesh's leading IT experts partner with premier OTT platform
         </motion.p>
 
         {/* CTAs */}
@@ -170,7 +169,7 @@ export function HeroSection() {
             data-ocid="hero.explore.button"
             className="w-full sm:w-auto px-8 py-3 bg-brand-orange text-white font-semibold rounded-full hover:opacity-90 transition-opacity shadow-lg text-sm sm:text-base"
           >
-            Explore the Collaboration
+            Explore the collaboration
           </button>
           <button
             type="button"
@@ -178,7 +177,7 @@ export function HeroSection() {
             data-ocid="hero.learn-more.button"
             className="w-full sm:w-auto px-8 py-3 bg-transparent border border-white/50 text-white font-semibold rounded-full hover:bg-white/10 transition-all text-sm sm:text-base"
           >
-            Learn More
+            Learn more
           </button>
         </motion.div>
 

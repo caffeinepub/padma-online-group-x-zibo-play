@@ -23,11 +23,11 @@ export function ContactSection() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <p className="text-brand-orange text-sm font-semibold uppercase tracking-widest mb-3">
-            Reach Out
+          <p className="text-brand-orange text-sm font-semibold tracking-widest mb-3">
+            Reach out
           </p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold uppercase text-white">
-            Connect with Us
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+            Connect with us
           </h2>
           <p className="mt-4 text-white/60 max-w-xl mx-auto">
             Have questions about our partnership or services? We'd love to hear
@@ -45,7 +45,7 @@ export function ContactSection() {
           >
             <div className="bg-white/5 rounded-2xl border border-white/10 p-8">
               <h3 className="text-lg font-bold text-white mb-6">
-                Send a Message
+                Send a message
               </h3>
               <form className="space-y-5" onSubmit={(e) => e.preventDefault()}>
                 <div>
@@ -53,7 +53,7 @@ export function ContactSection() {
                     htmlFor="name"
                     className="text-sm font-medium text-white/70 mb-1.5 block"
                   >
-                    Full Name
+                    Full name
                   </Label>
                   <Input
                     id="name"
@@ -71,7 +71,7 @@ export function ContactSection() {
                     htmlFor="email"
                     className="text-sm font-medium text-white/70 mb-1.5 block"
                   >
-                    Email Address
+                    Email address
                   </Label>
                   <Input
                     id="email"
@@ -127,7 +127,7 @@ export function ContactSection() {
                   data-ocid="contact.submit.button"
                   className="w-full py-3 bg-brand-orange text-white font-semibold rounded-xl hover:opacity-90 transition-opacity"
                 >
-                  Send Message
+                  Send message
                 </button>
               </form>
             </div>
@@ -143,7 +143,7 @@ export function ContactSection() {
           >
             <div className="bg-white/5 rounded-2xl border border-white/10 p-8">
               <h3 className="text-lg font-bold text-white mb-6">
-                Contact Information
+                Contact information
               </h3>
               <div className="space-y-5">
                 <div className="flex items-start gap-4">
@@ -151,7 +151,7 @@ export function ContactSection() {
                     <MapPin size={18} className="text-brand-orange" />
                   </div>
                   <div>
-                    <p className="text-xs font-semibold text-white/40 uppercase tracking-wider mb-0.5">
+                    <p className="text-xs font-semibold text-white/40 tracking-wider mb-0.5">
                       Address
                     </p>
                     <p className="text-white/80 font-medium">
@@ -164,7 +164,7 @@ export function ContactSection() {
                     <Mail size={18} className="text-brand-orange" />
                   </div>
                   <div>
-                    <p className="text-xs font-semibold text-white/40 uppercase tracking-wider mb-0.5">
+                    <p className="text-xs font-semibold text-white/40 tracking-wider mb-0.5">
                       Email
                     </p>
                     <a
@@ -180,7 +180,7 @@ export function ContactSection() {
                     <Globe size={18} className="text-brand-orange" />
                   </div>
                   <div>
-                    <p className="text-xs font-semibold text-white/40 uppercase tracking-wider mb-0.5">
+                    <p className="text-xs font-semibold text-white/40 tracking-wider mb-0.5">
                       Website
                     </p>
                     <a
@@ -210,13 +210,13 @@ export function ContactSection() {
 
             <div className="bg-white/5 rounded-2xl border border-white/10 p-6 text-center">
               <p className="text-white/60 text-sm mb-2">
-                Partnership Inquiries
+                Partnership inquiries
               </p>
               <p className="text-white font-semibold">
                 Padma Online Group × Zibo Play
               </p>
               <p className="text-brand-neon-green text-sm mt-1">
-                Bangladesh's Premier Digital Partnership
+                Bangladesh's premier digital partnership
               </p>
             </div>
           </motion.div>

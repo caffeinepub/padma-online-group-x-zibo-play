@@ -2,12 +2,12 @@ import { CheckCircle2 } from "lucide-react";
 import { motion } from "motion/react";
 
 const features = [
-  "Advanced CDN Infrastructure",
-  "AI-Powered Recommendations",
-  "4K Ultra HD Streaming",
-  "Multi-device Support",
-  "Secure Payment Gateway",
-  "24/7 Customer Support",
+  "Advanced CDN infrastructure",
+  "AI-powered recommendations",
+  "4K ultra HD streaming",
+  "Multi-device support",
+  "Secure payment gateway",
+  "24/7 customer support",
 ];
 
 const orbitDots = [
@@ -30,11 +30,11 @@ export function TechnologySection() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <p className="text-brand-neon-green text-sm font-semibold uppercase tracking-widest mb-3">
-            Technical Excellence
+          <p className="text-brand-neon-green text-sm font-semibold tracking-widest mb-3">
+            Technical excellence
           </p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold uppercase text-white">
-            The Future of Digital Entertainment
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+            The future of digital entertainment
           </h2>
         </motion.div>
 
@@ -95,7 +95,7 @@ export function TechnologySection() {
                 <div className="w-32 h-32 rounded-full bg-gradient-to-br from-brand-orange/20 to-brand-neon-green/20 flex items-center justify-center shadow-2xl border border-white/10">
                   <div className="text-center">
                     <div className="text-3xl font-extrabold text-white">4K</div>
-                    <div className="text-xs text-white/60 font-medium uppercase tracking-widest">
+                    <div className="text-xs text-white/60 font-medium tracking-widest">
                       Ultra HD
                     </div>
                   </div>
