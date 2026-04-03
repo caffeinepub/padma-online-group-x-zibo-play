@@ -1,4 +1,4 @@
-import { Menu, X } from "lucide-react";
+import { Menu } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
 
@@ -32,8 +32,8 @@ export function Navbar() {
         scrolled ? "bg-black/95 backdrop-blur-md shadow-lg" : "bg-black"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-center h-16 lg:h-20">
+      <div className="w-full px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-center h-14 lg:h-18">
           {/* Center nav (desktop) */}
           <nav
             className="hidden lg:flex items-center gap-1"
@@ -61,15 +61,20 @@ export function Navbar() {
           </nav>
 
           {/* Mobile hamburger */}
-          <button
-            type="button"
-            onClick={() => setMenuOpen(!menuOpen)}
-            data-ocid="nav.menu.toggle"
-            className="lg:hidden p-2 text-white rounded-md hover:bg-white/10"
-            aria-label="Toggle menu"
-          >
-            {menuOpen ? <X size={22} /> : <Menu size={22} />}
-          </button>
+          <div className="lg:hidden w-full flex items-center justify-between">
+            <span className="text-white text-xs font-semibold tracking-widest opacity-60">
+              padma online group
+            </span>
+            <button
+              type="button"
+              onClick={() => setMenuOpen(!menuOpen)}
+              data-ocid="nav.menu.toggle"
+              className="p-2 text-white rounded-md hover:bg-white/10"
+              aria-label="Toggle menu"
+            >
+              <Menu size={22} />
+            </button>
+          </div>
         </div>
       </div>
 
@@ -90,19 +95,11 @@ export function Navbar() {
                   key={link.href}
                   onClick={() => handleNav(link.href)}
                   data-ocid={`nav.mobile.${link.label.toLowerCase().replace(" ", "-")}.link`}
-                  className="text-left px-4 py-3 text-sm font-medium text-white/80 hover:text-white rounded-md hover:bg-white/10 transition-colors"
+                  className="w-full text-left px-4 py-3 text-sm font-medium text-white/80 hover:text-white rounded-md hover:bg-white/10 transition-colors"
                 >
                   {link.label}
                 </button>
               ))}
-              <button
-                type="button"
-                onClick={() => handleNav("#contact")}
-                data-ocid="nav.mobile.contact.button"
-                className="mt-2 px-5 py-2 text-sm font-semibold border border-brand-orange text-brand-orange rounded-full hover:bg-brand-orange hover:text-white transition-all"
-              >
-                Contact Us
-              </button>
             </div>
           </motion.div>
         )}

@@ -14,64 +14,68 @@ export function ContactSection() {
   });
 
   return (
-    <section id="contact" className="py-20 lg:py-28 bg-black">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section
+      id="contact"
+      className="py-16 lg:py-24 bg-black w-full overflow-x-hidden"
+    >
+      <div className="w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-center mb-16"
+          className="text-center mb-10"
         >
-          <p className="text-brand-orange text-sm font-semibold tracking-widest mb-3">
-            Reach out
+          <p className="text-brand-orange text-xs font-semibold tracking-widest mb-2">
+            reach out
           </p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
-            Connect with us
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+            connect with us
           </h2>
-          <p className="mt-4 text-white/60 max-w-xl mx-auto">
-            Have questions about our partnership or services? We'd love to hear
+          <p className="mt-3 text-white/60 text-sm max-w-md mx-auto">
+            have questions about our partnership or services? we'd love to hear
             from you.
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16">
+        <div className="grid lg:grid-cols-2 gap-6 lg:gap-12">
           {/* Contact Form */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
+            className="w-full"
           >
-            <div className="bg-white/5 rounded-2xl border border-white/10 p-8">
-              <h3 className="text-lg font-bold text-white mb-6">
-                Send a message
+            <div className="bg-white/5 rounded-2xl border border-white/10 p-5 sm:p-8">
+              <h3 className="text-base font-bold text-white mb-5">
+                send a message
               </h3>
-              <form className="space-y-5" onSubmit={(e) => e.preventDefault()}>
+              <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
                 <div>
                   <Label
                     htmlFor="name"
-                    className="text-sm font-medium text-white/70 mb-1.5 block"
+                    className="text-xs font-medium text-white/70 mb-1.5 block"
                   >
-                    Full name
+                    full name
                   </Label>
                   <Input
                     id="name"
                     data-ocid="contact.name.input"
-                    placeholder="Your full name"
+                    placeholder="your full name"
                     value={form.name}
                     onChange={(e) =>
                       setForm((p) => ({ ...p, name: e.target.value }))
                     }
-                    className="h-11 bg-white/10 border-white/20 text-white placeholder:text-white/40"
+                    className="h-10 bg-white/10 border-white/20 text-white placeholder:text-white/40 text-sm"
                   />
                 </div>
                 <div>
                   <Label
                     htmlFor="email"
-                    className="text-sm font-medium text-white/70 mb-1.5 block"
+                    className="text-xs font-medium text-white/70 mb-1.5 block"
                   >
-                    Email address
+                    email address
                   </Label>
                   <Input
                     id="email"
@@ -82,52 +86,52 @@ export function ContactSection() {
                     onChange={(e) =>
                       setForm((p) => ({ ...p, email: e.target.value }))
                     }
-                    className="h-11 bg-white/10 border-white/20 text-white placeholder:text-white/40"
+                    className="h-10 bg-white/10 border-white/20 text-white placeholder:text-white/40 text-sm"
                   />
                 </div>
                 <div>
                   <Label
                     htmlFor="subject"
-                    className="text-sm font-medium text-white/70 mb-1.5 block"
+                    className="text-xs font-medium text-white/70 mb-1.5 block"
                   >
-                    Subject
+                    subject
                   </Label>
                   <Input
                     id="subject"
                     data-ocid="contact.subject.input"
-                    placeholder="What is this about?"
+                    placeholder="what is this about?"
                     value={form.subject}
                     onChange={(e) =>
                       setForm((p) => ({ ...p, subject: e.target.value }))
                     }
-                    className="h-11 bg-white/10 border-white/20 text-white placeholder:text-white/40"
+                    className="h-10 bg-white/10 border-white/20 text-white placeholder:text-white/40 text-sm"
                   />
                 </div>
                 <div>
                   <Label
                     htmlFor="message"
-                    className="text-sm font-medium text-white/70 mb-1.5 block"
+                    className="text-xs font-medium text-white/70 mb-1.5 block"
                   >
-                    Message
+                    message
                   </Label>
                   <Textarea
                     id="message"
                     data-ocid="contact.message.textarea"
-                    placeholder="Your message..."
-                    rows={5}
+                    placeholder="your message..."
+                    rows={4}
                     value={form.message}
                     onChange={(e) =>
                       setForm((p) => ({ ...p, message: e.target.value }))
                     }
-                    className="bg-white/10 border-white/20 text-white placeholder:text-white/40"
+                    className="bg-white/10 border-white/20 text-white placeholder:text-white/40 text-sm"
                   />
                 </div>
                 <button
                   type="submit"
                   data-ocid="contact.submit.button"
-                  className="w-full py-3 bg-brand-orange text-white font-semibold rounded-xl hover:opacity-90 transition-opacity"
+                  className="w-full py-3 bg-brand-orange text-white font-semibold rounded-xl hover:opacity-90 transition-opacity text-sm"
                 >
-                  Send message
+                  send message
                 </button>
               </form>
             </div>
@@ -139,55 +143,55 @@ export function ContactSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="flex flex-col gap-6"
+            className="flex flex-col gap-4 w-full"
           >
-            <div className="bg-white/5 rounded-2xl border border-white/10 p-8">
-              <h3 className="text-lg font-bold text-white mb-6">
-                Contact information
+            <div className="bg-white/5 rounded-2xl border border-white/10 p-5 sm:p-8">
+              <h3 className="text-base font-bold text-white mb-5">
+                contact information
               </h3>
-              <div className="space-y-5">
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 bg-brand-orange/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <MapPin size={18} className="text-brand-orange" />
+              <div className="space-y-4">
+                <div className="flex items-start gap-3">
+                  <div className="w-9 h-9 bg-brand-orange/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <MapPin size={16} className="text-brand-orange" />
                   </div>
                   <div>
                     <p className="text-xs font-semibold text-white/40 tracking-wider mb-0.5">
-                      Address
+                      address
                     </p>
-                    <p className="text-white/80 font-medium">
+                    <p className="text-white/80 font-medium text-sm">
                       Dhaka, Bangladesh
                     </p>
                   </div>
                 </div>
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 bg-brand-orange/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Mail size={18} className="text-brand-orange" />
+                <div className="flex items-start gap-3">
+                  <div className="w-9 h-9 bg-brand-orange/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Mail size={16} className="text-brand-orange" />
                   </div>
                   <div>
                     <p className="text-xs font-semibold text-white/40 tracking-wider mb-0.5">
-                      Email
+                      email
                     </p>
                     <a
                       href="mailto:info@padmaonlinegroup.com"
-                      className="text-white/80 font-medium hover:text-brand-orange transition-colors"
+                      className="text-white/80 font-medium hover:text-brand-orange transition-colors text-sm break-all"
                     >
                       info@padmaonlinegroup.com
                     </a>
                   </div>
                 </div>
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 bg-brand-orange/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Globe size={18} className="text-brand-orange" />
+                <div className="flex items-start gap-3">
+                  <div className="w-9 h-9 bg-brand-orange/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Globe size={16} className="text-brand-orange" />
                   </div>
                   <div>
                     <p className="text-xs font-semibold text-white/40 tracking-wider mb-0.5">
-                      Website
+                      website
                     </p>
                     <a
                       href="https://padmaonlinegroup.com"
                       target="_blank"
                       rel="noreferrer"
-                      className="text-white/80 font-medium hover:text-brand-orange transition-colors"
+                      className="text-white/80 font-medium hover:text-brand-orange transition-colors text-sm"
                     >
                       padmaonlinegroup.com
                     </a>
@@ -202,20 +206,20 @@ export function ContactSection() {
               target="_blank"
               rel="noreferrer"
               data-ocid="contact.whatsapp.button"
-              className="flex items-center justify-center gap-3 py-5 bg-green-500 hover:bg-green-600 text-white font-bold text-lg rounded-2xl transition-colors shadow-lg"
+              className="w-full flex items-center justify-center gap-3 py-4 bg-green-500 hover:bg-green-600 text-white font-bold text-base rounded-2xl transition-colors shadow-lg"
             >
-              <MessageCircle size={26} />
-              Chat on WhatsApp
+              <MessageCircle size={22} />
+              chat on WhatsApp
             </a>
 
-            <div className="bg-white/5 rounded-2xl border border-white/10 p-6 text-center">
-              <p className="text-white/60 text-sm mb-2">
-                Partnership inquiries
+            <div className="bg-white/5 rounded-2xl border border-white/10 p-5 text-center">
+              <p className="text-white/60 text-xs mb-1">
+                partnership inquiries
               </p>
-              <p className="text-white font-semibold">
+              <p className="text-white font-semibold text-sm">
                 Padma Online Group × Zibo Play
               </p>
-              <p className="text-brand-neon-green text-sm mt-1">
+              <p className="text-brand-neon-green text-xs mt-1">
                 Bangladesh's premier digital partnership
               </p>
             </div>

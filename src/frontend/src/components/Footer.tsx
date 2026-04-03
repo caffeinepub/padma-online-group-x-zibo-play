@@ -1,4 +1,10 @@
-import { Facebook, Instagram, Linkedin, Youtube } from "lucide-react";
+import {
+  Facebook,
+  Instagram,
+  Linkedin,
+  MessageCircle,
+  Youtube,
+} from "lucide-react";
 
 const sitemapColumns = [
   {
@@ -111,13 +117,22 @@ export function Footer() {
         {/* Social icons */}
         <div className="flex items-center justify-center gap-4 mb-10">
           {[
-            { Icon: Facebook, label: "Facebook", href: "https://facebook.com" },
+            {
+              Icon: Facebook,
+              label: "Facebook",
+              href: "https://www.facebook.com/share/17MWkBFfw8/",
+            },
             { Icon: Youtube, label: "YouTube", href: "https://youtube.com" },
             { Icon: Linkedin, label: "LinkedIn", href: "https://linkedin.com" },
             {
               Icon: Instagram,
               label: "Instagram",
               href: "https://instagram.com",
+            },
+            {
+              Icon: MessageCircle,
+              label: "WhatsApp",
+              href: "https://wa.me/8801626173639",
             },
           ].map(({ Icon, label, href }) => (
             <a

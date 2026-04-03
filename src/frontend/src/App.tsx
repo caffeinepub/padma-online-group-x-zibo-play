@@ -9,9 +9,9 @@ import { VisionSection } from "./components/VisionSection";
 
 export default function App() {
   return (
-    <div className="min-h-screen font-poppins">
+    <div className="min-h-screen font-poppins w-full overflow-x-hidden">
       <Navbar />
-      <main>
+      <main className="w-full">
         <HeroSection />
         <AboutSection />
         <VisionSection />
